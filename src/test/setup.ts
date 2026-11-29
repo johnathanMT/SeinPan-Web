@@ -10,7 +10,10 @@ function mediaQueryList(query: string): MediaQueryList {
     onchange: null,
     addEventListener: () => undefined,
     removeEventListener: () => undefined,
+    // Still part of the MediaQueryList type, so the mock has to provide them.
+    // eslint-disable-next-line @typescript-eslint/no-deprecated
     addListener: () => undefined,
+    // eslint-disable-next-line @typescript-eslint/no-deprecated
     removeListener: () => undefined,
     dispatchEvent: () => false,
   };
